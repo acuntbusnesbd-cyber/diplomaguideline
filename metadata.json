@@ -1,0 +1,8 @@
+{
+  "name": "Pathshala Pro",
+  "description": "Structured online learning portal and academic administration platform for Bangladeshi students and instructors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
